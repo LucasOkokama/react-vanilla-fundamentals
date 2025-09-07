@@ -1,0 +1,106 @@
+.message-date-container {
+  margin-top: 46px;
+  margin-bottom: 32px;
+  display: flex;
+  align-items: center;
+  padding-right: 32px;
+}
+
+.message-date-divisor {
+  height: 2px;
+  width: 100%;
+  display: block;
+  background-color: #f0f0f0;
+  border-radius: 50%;
+}
+
+.message-date {
+  font-weight: 700;
+  font-size: 14px;
+  padding-inline: 26px;
+  white-space: nowrap;
+  color: #a5a5a5;
+}
+
+.chat-message {
+  display: flex;
+  gap: 12px;
+  padding-right: 32px;
+}
+
+.chat-message--reverse {
+  flex-direction: row-reverse;
+}
+
+.chat-message--differente-date-spaced {
+  margin-top: 32px;
+}
+
+.chat-avatar {
+  width: 55px;
+  height: 55px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.chat-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.chat-card {
+  max-width: 380px;
+  width: 100%;
+  background-color: #f3f1ff;
+  padding-inline: 20px;
+}
+
+.chat-card-border-round--first {
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+.chat-card-border-round--last {
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+}
+
+.chat-card-top-padding--first {
+  padding-top: 16px;
+}
+
+.chat-card-top-padding--middlelast {
+  padding-top: 12px;
+}
+
+.chat-card-bottom-padding--last {
+  padding-bottom: 16px;
+}
+
+.chat-header {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding-bottom: 8px;
+}
+
+.chat-header > span {
+  color: #8a8a8a;
+  font-size: 14px;
+}
+
+.chat-content {
+  text-align: left;
+  line-height: 26px;
+}
+
+.chat-text {
+  margin: 0;
+}
+
+.chat-image {
+  width: 80%;
+  border-radius: 4px;
+  margin-top: 10px;
+}
