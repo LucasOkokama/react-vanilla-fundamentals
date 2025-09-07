@@ -1,0 +1,69 @@
+.ticket-wrapper {
+  width: 100%;
+  height: 100%;
+  padding: 6px 12px;
+  box-sizing: border-box;
+}
+
+.ticket-card {
+  display: flex;
+  padding: 12px 14px;
+  height: 100%;
+  background-color: #fff7fe;
+  border: 1px solid #e0e0e0ff;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.ticket-content {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.ticket-info-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: left;
+  width: 220px;
+}
+
+.ticket-code-system {
+  display: flex;
+  justify-content: space-between;
+}
+
+.ticket-system {
+  color: #352dff;
+}
+
+.ticket-title {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 90%;
+}
+
+.ticket-info-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 210px;
+  text-align: right;
+  color: #adadadff;
+  font-size: 14px;
+}
+
+.ticket-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ticket-letra {
+  background-color: #969797;
+  padding: 2px 6px;
+  border-radius: 50%;
+  color: white;
+}

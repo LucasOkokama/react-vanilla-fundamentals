@@ -1,0 +1,30 @@
+.checkbox-circle {
+  height: var(--checkbox-size);
+  width: var(--checkbox-size);
+  display: block;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.ticket-checkbox-container input[type='checkbox'] {
+  visibility: hidden;
+}
+
+.ticket-checkbox-container label {
+  position: relative;
+  display: flex;
+}
+
+.ticket-checkbox-container span {
+  width: calc(var(--checkbox-size) - 6px);
+  height: calc(var(--checkbox-size) - 6px);
+  transform: translate(35%, 35%);
+  background-color: #222222;
+  border: 0px;
+  visibility: hidden;
+}
+
+.ticket-checkbox-container input[type='checkbox']:checked + label > span {
+  visibility: visible;
+}
